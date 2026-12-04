@@ -122,7 +122,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground relative;
   }
   html {
     @apply font-sans;
@@ -133,4 +133,9 @@
   h2 {
     @apply text-2xl font-semibold;
   }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
 }

@@ -1,11 +1,15 @@
-import Curriculum from "./components/core/curriculum"
+import Curriculum from "./components/core/curriculum";
+import Navbar from "./components/core/navbar";
 
 export function App() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <Curriculum />
-    </main>
-  )
+    <>
+      <Navbar />
+      <main className="min-h-screen bg-background text-foreground max-w-7xl mx-auto">
+        <Curriculum />
+      </main>
+    </>
+  );
 }
 
-export default App
+export default App;

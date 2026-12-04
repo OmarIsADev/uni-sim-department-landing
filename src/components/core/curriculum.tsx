@@ -14,7 +14,7 @@ function Curriculum() {
   const { filtered, length, filter, query, setFilter, setQuery } = useTable();
 
   return (
-    <section className="flex flex-col gap-4">
+    <section id="curriculum" className="flex flex-col gap-4">
       <div className="flex w-full justify-between max-sm:flex-col gap-2">
         <h2>Curriculum</h2>
         <p className="font-light text-sm">
@@ -40,30 +40,32 @@ function Curriculum() {
           onChange={(e) => setQuery(e.target.value)}
         />
       </div>
-      <Table className="border">
-        <TableHeader>
-          <TableRow>
-            <TableHead className="w-32">Code</TableHead>
-            <TableHead className="w-[100%-8rem-5rem-1rem-8rem]">
-              Course Title
-            </TableHead>
-            <TableHead className="w-20">Type</TableHead>
-            <TableHead className="w-4 text-right">Credits</TableHead>
-            <TableHead className="w-32">Prerequisites</TableHead>
-          </TableRow>
-        </TableHeader>
-        <TableBody>
-          {filtered.map((course) => (
-            <TableRow key={course.code}>
-              <TableCell>{course.code}</TableCell>
-              <TableCell>{course.title}</TableCell>
-              <TableCell className="text-primary">{course.type}</TableCell>
-              <TableCell className="text-right">{course.credits}</TableCell>
-              <TableCell>{course.prerequisite}</TableCell>
+      <div className="border rounded-lg">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead className="w-32">Code</TableHead>
+              <TableHead className="w-[100%-8rem-5rem-1rem-8rem]">
+                Course Title
+              </TableHead>
+              <TableHead className="w-20">Type</TableHead>
+              <TableHead className="w-4 text-right">Credits</TableHead>
+              <TableHead className="w-32">Prerequisites</TableHead>
             </TableRow>
-          ))}
-        </TableBody>
-      </Table>
+          </TableHeader>
+          <TableBody>
+            {filtered.map((course) => (
+              <TableRow key={course.code}>
+                <TableCell>{course.code}</TableCell>
+                <TableCell>{course.title}</TableCell>
+                <TableCell className="text-primary">{course.type}</TableCell>
+                <TableCell className="text-right">{course.credits}</TableCell>
+                <TableCell>{course.prerequisite}</TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
+      </div>
     </section>
   );
 }
