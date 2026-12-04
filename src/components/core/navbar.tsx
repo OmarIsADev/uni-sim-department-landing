@@ -31,7 +31,7 @@ function Navbar() {
         <nav>
           <ul className="flex gap-2">
             {links.map((link) => (
-              <li key={link.href.split("#")[0]}>
+              <li key={link.href}>
                 <Button variant="link" asChild>
                   <a href={link.href}>{link.title}</a>
                 </Button>
