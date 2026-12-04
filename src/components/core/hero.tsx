@@ -26,7 +26,6 @@ const stats = [
     index: "04 / DEGREE",
     value: "132",
     label: "Total Credit Hours",
-    accent: true,
   },
 ];
 
@@ -69,7 +68,6 @@ function Hero() {
               <CardDescription
                 className={[
                   "font-mono text-[11px] tracking-[0.14em] uppercase",
-                  stat.accent ? "text-destructive" : "",
                 ].join(" ")}
               >
                 {stat.index}
@@ -79,8 +77,7 @@ function Hero() {
             <CardContent className="gap-1">
               <div
                 className={[
-                  "text-4xl font-semibold tracking-tight",
-                  stat.accent ? "text-primary" : "text-foreground",
+                  "text-4xl font-semibold tracking-tight text-foreground",
                 ].join(" ")}
               >
                 {stat.value}

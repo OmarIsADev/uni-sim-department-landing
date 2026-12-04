@@ -45,7 +45,7 @@ function Tracks() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {tracks.map((track) => (
-          <Card key={track.index} className="justify-between">
+          <Card key={track.index}>
             <CardHeader>
               <CardDescription className="font-mono text-[11px] tracking-[0.14em] uppercase">
                 {track.index}

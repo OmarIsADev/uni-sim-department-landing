@@ -29,9 +29,13 @@ function Curriculum() {
     <section id="curriculum" className="flex flex-col gap-4">
       <div className="flex w-full justify-between max-sm:flex-col gap-2">
         <h2>Curriculum</h2>
-        <p className="font-light text-sm">
-          Showing <span className="font-semibold">{paginated.length}</span> of{" "}
-          {length} Courses
+        <p className="font-light text-sm text-muted-foreground">
+          Showing{" "}
+          <span className="font-semibold text-foreground">
+            {paginated.length}
+          </span>{" "}
+          of <span className="font-semibold text-foreground">{length}</span>{" "}
+          Courses
         </p>
       </div>
       <div className="flex w-full justify-between max-sm:flex-col gap-2">
