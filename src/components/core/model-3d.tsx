@@ -43,11 +43,7 @@ class ModelErrorBoundary extends Component<
   }
 }
 
-function BlenderModel({
-  model,
-}: {
-  model: string;
-}) {
+function BlenderModel({ model }: { model: string }) {
   const { scene } = useGLTF(`${MODEL_PATH}/${model}.glb`);
   const cloned = scene.clone();
 
@@ -103,10 +99,10 @@ function Model3D() {
 
         <div className="flex gap-2">
           <Select value={model} onValueChange={setModel}>
-            <Button asChild>
-            <SelectTrigger size="sm" className="capitalize">
-              <SelectValue placeholder="Select Model" />
-            </SelectTrigger>
+            <Button size="sm" asChild>
+              <SelectTrigger size="sm" className="capitalize">
+                <SelectValue placeholder="Select Model" />
+              </SelectTrigger>
             </Button>
             <SelectContent>
               <SelectGroup>
