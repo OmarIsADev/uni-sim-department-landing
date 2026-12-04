@@ -1,4 +1,5 @@
 import Curriculum from "./components/core/curriculum";
+import Footer from "./components/core/footer";
 import Hero from "./components/core/hero";
 import Model3D from "./components/core/model-3d";
 import Navbar from "./components/core/navbar";
@@ -18,6 +19,7 @@ export function App() {
         <Separator />
         <Curriculum />
       </main>
+      <Footer />
     </>
   );
 }
